@@ -36,7 +36,7 @@ Dataset Features Include:
   - Orders
   - Amount
 ## Dataset Size:
-  - 11,251 customer transactions
+  - 11,251 rows (8 exact duplicates are removed during cleaning)
   - Multiple customer and sales attributes
 # 🔍 Analysis Performed
 ## 1. Data Cleaning
@@ -66,11 +66,11 @@ Created visualizations using:
 ### Visualization helped identify patterns and trends hidden inside the raw dataset.
 # 📊 Key Insights
 ## Some important findings from the analysis:
-  - Female customers showed higher purchase contribution compared to male customers.
-  - The 26–35 years age group represented the most active customer segment.
-  - Major product categories contributed significantly to overall revenue generation.
-  - Certain states showed higher customer participation and sales contribution.
-  - Customer demographic analysis provided insights for targeted marketing strategies.
+  - Female customers generated about ₹7.43 crore against ₹3.19 crore from male customers, roughly 70% of revenue.
+  - The 26–35 age group is the largest segment, with about 40% of both records and revenue.
+  - Food is the top category at about ₹3.39 crore, roughly twice Clothing & Apparel.
+  - Uttar Pradesh, Maharashtra and Karnataka are the top three states by revenue.
+  - IT Sector, Healthcare and Aviation are the top three occupations by revenue.
 ## 💡 Business Recommendations
 Based on the analysis:
   - Focus marketing campaigns on high-performing customer segments.
@@ -78,29 +78,33 @@ Based on the analysis:
   - Optimize inventory planning for high-demand categories.
   - Use demographic insights for targeted promotional campaigns.
 # 📁 Project Structure
-  Diwali-Sales-Analysis/
-  │
-  ├── Diwali_sales.ipynb
-  │
-  ├── Diwali Sales Data.csv
-  │
-  ├── README.md
-  │
-  └── Images/
-      └── Visualizations/
+```text
+Diwali-Sales-Analysis-Python-EDA/
+├── Images/                                  # Charts exported from the notebook
+├── Projects_2_Diwali_Sales_Analysis/
+│   ├── Diwali Sales Data.csv
+│   └── Diwali_sales.ipynb
+└── README.md
+```
 
 # 🚀 How to Run the Project
 ## 1. Clone the repository
-git clone https://github.com/manish56ym-dot/Diwali_Sales_Analysis.git
+```bash
+git clone https://github.com/manish56ym-dot/Diwali-Sales-Analysis-Python-EDA.git
+cd Diwali-Sales-Analysis-Python-EDA/Projects_2_Diwali_Sales_Analysis
+```
 
 ## 2. Install required libraries
-pip install pandas numpy matplotlib seaborn openpyxl
+```bash
+pip install pandas numpy matplotlib seaborn jupyter
+```
 
 ## 3. Open Jupyter Notebook
+```bash
 jupyter notebook
+```
 
-## 4. Run:
-Diwali_sales.ipynb
+## 4. Open and run `Diwali_sales.ipynb`
 
 ## 📈 Project Outcome
 This project demonstrates the complete workflow of a Data Analytics project:
